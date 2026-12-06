@@ -24,14 +24,12 @@ pip install mne-bids
 
 ## الكلمات اللي بتضيفها
 
-**64 عنصراً عربياً** (الدوال: 57، الثوابت: 7).
+**60 عنصراً عربياً** (الدوال: 54، الثوابت: 6).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
 | `من_بيدس_إحصاءات_عدد_يفينتس` | `mne_bids.stats.count_events` | دالة |
-| `من_بيدس_إعداد_يمج_كورد_فراميس` | `mne_bids.config.EmgCoordFrames` | دالة |
 | `من_بيدس_اقرأ_اقرأ_راو_بيدس` | `mne_bids.read.read_raw_bids` | دالة |
-| `من_بيدس_اقرأ_اقرأ_يبوتشس_بيدس` | `mne_bids.read.read_epochs_bids` | دالة |
 | `من_بيدس_اقرأ_جلب_رأس_مري_ترانس` | `mne_bids.read.get_head_mri_trans` | دالة |
 | `من_بيدس_اقرأ_يفينتس_ملف_إلى_انوتاتيون_كوارجس` | `mne_bids.read.events_file_to_annotation_kwargs` | دالة |
 | `من_بيدس_اكتب_اكتب_انات` | `mne_bids.write.write_anat` | دالة |
@@ -42,18 +40,17 @@ pip install mne-bids
 | `من_بيدس_اكتب_جلب_انات_لاندماركس` | `mne_bids.write.get_anat_landmarks` | دالة |
 | `من_بيدس_اكتب_مارك_تشانيلس` | `mne_bids.write.mark_channels` | دالة |
 | `من_بيدس_اكتب_ماك_داتاسيت_ديسكريبتيون` | `mne_bids.write.make_dataset_description` | دالة |
+| `من_بيك_جلب_كويل_أنواع` | `mne_bids.pick.get_coil_types` | دالة |
 | `من_بيدس_بيك_كويل_نوع` | `mne_bids.pick.coil_type` | دالة |
 | `من_بيدس_ديج_تيمبلات_إلى_رأس` | `mne_bids.dig.template_to_head` | دالة |
 | `من_بيدس_ديج_كونفيرت_مونتاج_إلى_راس` | `mne_bids.dig.convert_montage_to_ras` | دالة |
 | `من_بيدس_ديج_كونفيرت_مونتاج_إلى_مري` | `mne_bids.dig.convert_montage_to_mri` | دالة |
 | `من_بيدس_سيديكار_وبداتيس_حدّث_انات_لاندماركس` | `mne_bids.sidecar_updates.update_anat_landmarks` | دالة |
 | `من_بيدس_سيديكار_وبداتيس_حدّث_سيديكار_جسون` | `mne_bids.sidecar_updates.update_sidecar_json` | دالة |
-| `من_بيدس_فيسيو_يتراكينج_اكتب_يتراك_كاليبراتيون` | `mne_bids.physio.eyetracking.write_eyetrack_calibration` | دالة |
 | `من_بيدس_كوبيفيليس_كوبيفيل_بتي` | `mne_bids.copyfiles.copyfile_bti` | دالة |
 | `من_بيدس_كوبيفيليس_كوبيفيل_برينفيسيون` | `mne_bids.copyfiles.copyfile_brainvision` | دالة |
 | `من_بيدس_كوبيفيليس_كوبيفيل_كتف` | `mne_bids.copyfiles.copyfile_ctf` | دالة |
 | `من_بيدس_كوبيفيليس_كوبيفيل_كيت` | `mne_bids.copyfiles.copyfile_kit` | دالة |
-| `من_بيدس_كوبيفيليس_كوبيفيل_ميف` | `mne_bids.copyfiles.copyfile_mef` | دالة |
 | `من_بيدس_كوبيفيليس_كوبيفيل_يجلاب` | `mne_bids.copyfiles.copyfile_eeglab` | دالة |
 | `من_بيدس_كوبيفيليس_كوبيفيل_يدف` | `mne_bids.copyfiles.copyfile_edf` | دالة |
 | `من_بيدس_كوماندس_شغّل_برينت_هيلب` | `mne_bids.commands.run.print_help` | دالة |
@@ -88,7 +85,6 @@ pip install mne-bids
 | `من_بيدس_إعداد_BIDS_فيرسيون` | `mne_bids.config.BIDS_VERSION` | ثابت |
 | `من_بيدس_إعداد_DOI` | `mne_bids.config.DOI` | ثابت |
 | `من_بيدس_إعداد_PYBV_فيرسيون` | `mne_bids.config.PYBV_VERSION` | ثابت |
-| `من_بيدس_إعداد_كوريريدير_فيرسيون` | `mne_bids.config.CURRYREADER_VERSION` | ثابت |
 | `من_بيدس_إعداد_يجلابيو_فيرسيون` | `mne_bids.config.EEGLABIO_VERSION` | ثابت |
 | `من_بيدس_اكتب_BIDS_فيرسيون` | `mne_bids.write.BIDS_VERSION` | ثابت |
 | `من_بيدس_اكتب_PYBV_فيرسيون` | `mne_bids.write.PYBV_VERSION` | ثابت |
