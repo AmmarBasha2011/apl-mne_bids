@@ -1,20 +1,20 @@
 {
-  "name": "mne_bids",
-  "package": "mne-bids",
-  "version": "1.0.0",
-  "title": "مكتبة mne_bids — مكتبة mne_bids للغة APL للغة APL",
-  "description": "مكتبة mne_bids للغة APL. كلمات عربية للغة APL تلف حزمة mne_bids.",
-  "entry": "mne_bids_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mne-bids"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mne_bids"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mne_bids"
+ "name": "mne_bids",
+ "package": "mne-bids",
+ "version": "1.0.0",
+ "title": "مكتبة mne_bids للغة APL",
+ "description": "مكتبة mne_bids للغة APL. كلمات عربية للغة APL تلف حزمة mne_bids.",
+ "entry": "mne_bids_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mne-bids"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mne_bids"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mne_bids"
 }
